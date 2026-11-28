@@ -419,7 +419,7 @@ export const cases: RenovationCase[] = [
     objectType: "apartment",
     area: 75,
     complex: "Гринвич",
-    cover: "/placeholders/repair-in-progress/cover-05.webp",
+    cover: "/cases/greenwich/cover.webp",
     card: "/cases/greenwich/oblojka.webp",
     plan: "/cases/greenwich/plan-new.webp",
     gallery: [
