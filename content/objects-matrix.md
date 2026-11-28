@@ -9,11 +9,12 @@
 
 | Рабочий slug (черновик) | Папка | Img | Vid | Docs | Статус | Заметки |
 |-------------------------|-------|-----|-----|------|--------|---------|
+| barsuanbashevo | Коттедж Барсуанбашево | gallery 01–17 + cover + oblojka | — | — | published | title «Коттедж с. Барсуанбашево»; без area; cover с медведем ~2.8∶1; card без медведя 4∶3; сырьё `Проекты/Коттедж Барсуанбашево` |
 | imperial | ЖК Империал | 0 | 1 | — | video-only | В каталоге: cover `#070B14` + after.mp4 + poster; без area/summary/фото; сырьё `Проекты/ЖК Империал` |
 | gran-familia | ЖК GranFamilia, 50 кв м | 10+ | 1 | Информация.docx | ready | В каталоге: cover + gallery/01–09 + after.mp4 |
 | banya | Баня | 24 | 2 | Описание.docx | partial | + ChatGPT-картинки — не в прод |
 | grand-family | ЖК Гранд Фамили | 19 | 0 | Информация.docx | partial | JPG готовее остальных; см. gran-familia |
-| grani-sultanova-28 | ЖК Грани Султанова 28, ноябрь 2025 | 7 | 0 | — | gallery-before | В каталоге: только «до» (gallery/01–07.webp), cover цвет #070B14; нет summary/area/после |
+| grani-sultanova-28 | ЖК Грани Султанова 28, ноябрь 2025 | gallery 01–05 + gallery-before 01–07 + cover + oblojka | — | — | published | title «ЖК Грани»; cover с медведем ~2.8∶1; card без медведя 4∶3; сырьё `Проекты/ЖК Грани Султанова 28, ноябрь 2025` |
 | yarkiy | ЖК Яркий | gallery-before 01–07 | — | — | draft-before | cover `#070B14`; без area/summary/oblojka; сырьё `Проекты/ЖК Яркий, май 2025/Фото до` |
 | internatsionalnaya | Интернациональная, 40 кв м | 12+ | 1 | Описание.docx | ready | В каталоге: cover+card, gallery/01–12, after.mp4 (из «От Артура»); ~40 м², ~70 дн. |
 | bystro-lunch | Кафе Быстро Ланч | gallery-before 01–05 | — | — | draft-before | commercial; cover `#070B14`; без area/summary/oblojka; сырьё `Проекты/Кафе Быстро Ланч, февраль 2025/Фото до` |

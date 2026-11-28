@@ -29,10 +29,11 @@ export type RenovationCase = {
   /**
    * Catalog grid preview («Обложка»), 4∶3 — no bear.
    * Required whenever `cover` is an image with the mascot.
+   * Own `oblojka` (not placeholder) must also appear in `gallery` at position 3, 4, or 5.
    */
   card?: string;
   summary?: string;
-  /** Finished renovation photos — main gallery block */
+  /** Finished renovation photos — main gallery block (include own card/oblojka at slot 3–5) */
   gallery?: (string | CaseGalleryItem)[];
   /** Before photos — separate block after gallery + videos */
   galleryBefore?: (string | CaseGalleryItem)[];
@@ -62,6 +63,58 @@ export const AREA_FILTERS = [
 
 /** Newest first. Add published cases at the top. */
 export const cases: RenovationCase[] = [
+  {
+    slug: "grani-sultanova-28",
+    title: "ЖК Грани",
+    objectType: "apartment",
+    complex: "Грани",
+    cover: "/cases/grani-sultanova-28/cover.webp",
+    card: "/cases/grani-sultanova-28/oblojka.webp",
+    gallery: [
+      "/cases/grani-sultanova-28/gallery/01.webp",
+      "/cases/grani-sultanova-28/gallery/02.webp",
+      "/cases/grani-sultanova-28/gallery/03.webp",
+      "/cases/grani-sultanova-28/oblojka.webp",
+      "/cases/grani-sultanova-28/gallery/04.webp",
+      "/cases/grani-sultanova-28/gallery/05.webp",
+    ],
+    galleryBefore: [
+      "/cases/grani-sultanova-28/gallery-before/01.webp",
+      "/cases/grani-sultanova-28/gallery-before/02.webp",
+      "/cases/grani-sultanova-28/gallery-before/03.webp",
+      "/cases/grani-sultanova-28/gallery-before/04.webp",
+      "/cases/grani-sultanova-28/gallery-before/05.webp",
+      "/cases/grani-sultanova-28/gallery-before/06.webp",
+      "/cases/grani-sultanova-28/gallery-before/07.webp",
+    ],
+  },
+  {
+    slug: "barsuanbashevo",
+    title: "Коттедж с. Барсуанбашево",
+    objectType: "house",
+    cover: "/cases/barsuanbashevo/cover.webp",
+    card: "/cases/barsuanbashevo/oblojka.webp",
+    gallery: [
+      "/cases/barsuanbashevo/gallery/01.webp",
+      "/cases/barsuanbashevo/gallery/02.webp",
+      "/cases/barsuanbashevo/oblojka.webp",
+      "/cases/barsuanbashevo/gallery/03.webp",
+      "/cases/barsuanbashevo/gallery/04.webp",
+      "/cases/barsuanbashevo/gallery/05.webp",
+      "/cases/barsuanbashevo/gallery/06.webp",
+      "/cases/barsuanbashevo/gallery/07.webp",
+      "/cases/barsuanbashevo/gallery/08.webp",
+      "/cases/barsuanbashevo/gallery/09.webp",
+      "/cases/barsuanbashevo/gallery/10.webp",
+      "/cases/barsuanbashevo/gallery/11.webp",
+      "/cases/barsuanbashevo/gallery/12.webp",
+      "/cases/barsuanbashevo/gallery/13.webp",
+      "/cases/barsuanbashevo/gallery/14.webp",
+      "/cases/barsuanbashevo/gallery/15.webp",
+      "/cases/barsuanbashevo/gallery/16.webp",
+      "/cases/barsuanbashevo/gallery/17.webp",
+    ],
+  },
   {
     slug: "imperial",
     title: "ЖК Империал",
@@ -103,8 +156,14 @@ export const cases: RenovationCase[] = [
     slug: "hart-development",
     title: "Офис Hart Development",
     objectType: "commercial",
-    cover: "/placeholders/repair-in-progress/cover-03.webp",
-    card: "/placeholders/repair-in-progress/card-03.webp",
+    cover: "/cases/hart-development/cover.webp",
+    card: "/cases/hart-development/oblojka.webp",
+    gallery: [
+      "/cases/hart-development/gallery/01.webp",
+      "/cases/hart-development/gallery/02.webp",
+      "/cases/hart-development/oblojka.webp",
+      "/cases/hart-development/gallery/03.webp",
+    ],
     videos: [
       {
         src: "/cases/hart-development/after.mp4",
@@ -290,6 +349,7 @@ export const cases: RenovationCase[] = [
     gallery: [
       "/cases/murzina/gallery/01.webp",
       "/cases/murzina/gallery/02.webp",
+      "/cases/murzina/oblojka.webp",
       "/cases/murzina/gallery/03.webp",
     ],
   },
@@ -325,9 +385,23 @@ export const cases: RenovationCase[] = [
     objectType: "apartment",
     area: 58,
     complex: "Город природы",
-    cover: "/placeholders/repair-in-progress/cover-03.webp",
-    card: "/placeholders/repair-in-progress/card-03.webp",
+    cover: "/cases/spatara/cover.webp",
+    card: "/cases/spatara/oblojka.webp",
     plan: "/cases/spatara/plan-new.webp",
+    gallery: [
+      "/cases/spatara/gallery/01.webp",
+      "/cases/spatara/gallery/02.webp",
+      "/cases/spatara/gallery/03.webp",
+      "/cases/spatara/oblojka.webp",
+      "/cases/spatara/gallery/04.webp",
+      "/cases/spatara/gallery/05.webp",
+      "/cases/spatara/gallery/06.webp",
+      "/cases/spatara/gallery/07.webp",
+      "/cases/spatara/gallery/08.webp",
+      "/cases/spatara/gallery/09.webp",
+      "/cases/spatara/gallery/10.webp",
+      "/cases/spatara/gallery/11.webp",
+    ],
   },
   {
     slug: "entuziastov-7",
@@ -353,6 +427,7 @@ export const cases: RenovationCase[] = [
       "/cases/greenwich/gallery/02.webp",
       "/cases/greenwich/gallery/03.webp",
       "/cases/greenwich/gallery/04.webp",
+      "/cases/greenwich/oblojka.webp",
       "/cases/greenwich/gallery/05.webp",
       "/cases/greenwich/gallery/06.webp",
     ],
@@ -386,12 +461,15 @@ export const cases: RenovationCase[] = [
     cover: "/cases/kommunisticheskaya-98/cover.webp",
     card: "/cases/kommunisticheskaya-98/oblojka.webp",
     gallery: [
+      "/cases/kommunisticheskaya-98/gallery/10.webp",
+      "/cases/kommunisticheskaya-98/gallery/09.webp",
+      "/cases/kommunisticheskaya-98/gallery/03.webp",
+      "/cases/kommunisticheskaya-98/gallery/06.webp",
+      "/cases/kommunisticheskaya-98/oblojka.webp",
+      "/cases/kommunisticheskaya-98/gallery/05.webp",
       "/cases/kommunisticheskaya-98/gallery/01.webp",
       "/cases/kommunisticheskaya-98/gallery/02.webp",
-      "/cases/kommunisticheskaya-98/gallery/03.webp",
       "/cases/kommunisticheskaya-98/gallery/04.webp",
-      "/cases/kommunisticheskaya-98/gallery/05.webp",
-      "/cases/kommunisticheskaya-98/gallery/06.webp",
       "/cases/kommunisticheskaya-98/gallery/07.webp",
       "/cases/kommunisticheskaya-98/gallery/08.webp",
     ],
@@ -456,11 +534,15 @@ export const cases: RenovationCase[] = [
     gallery: [
       "/cases/entuziastov-12/gallery/01.webp",
       "/cases/entuziastov-12/gallery/02.webp",
+      "/cases/entuziastov-12/oblojka.webp",
       "/cases/entuziastov-12/gallery/03.webp",
       "/cases/entuziastov-12/gallery/04.webp",
       "/cases/entuziastov-12/gallery/05.webp",
       "/cases/entuziastov-12/gallery/06.webp",
       "/cases/entuziastov-12/gallery/07.webp",
+      "/cases/entuziastov-12/gallery/08.webp",
+      "/cases/entuziastov-12/gallery/09.webp",
+      "/cases/entuziastov-12/gallery/10.webp",
     ],
     videos: [
       {
@@ -477,15 +559,16 @@ export const cases: RenovationCase[] = [
     cover: "/cases/chernikovka-stalinka/cover.webp",
     card: "/cases/chernikovka-stalinka/oblojka.webp",
     gallery: [
+      "/cases/chernikovka-stalinka/gallery/06.webp",
+      "/cases/chernikovka-stalinka/gallery/11.webp",
+      "/cases/chernikovka-stalinka/gallery/09.webp",
+      "/cases/chernikovka-stalinka/oblojka.webp",
       "/cases/chernikovka-stalinka/gallery/01.webp",
       "/cases/chernikovka-stalinka/gallery/02.webp",
-      "/cases/chernikovka-stalinka/gallery/03.webp",
       "/cases/chernikovka-stalinka/gallery/04.webp",
       "/cases/chernikovka-stalinka/gallery/05.webp",
-      "/cases/chernikovka-stalinka/gallery/06.webp",
       "/cases/chernikovka-stalinka/gallery/07.webp",
       "/cases/chernikovka-stalinka/gallery/08.webp",
-      "/cases/chernikovka-stalinka/gallery/09.webp",
       "/cases/chernikovka-stalinka/gallery/10.webp",
     ],
     videos: [
@@ -502,7 +585,6 @@ export const cases: RenovationCase[] = [
       "/cases/chernikovka-stalinka/gallery-before/04.webp",
       "/cases/chernikovka-stalinka/gallery-before/05.webp",
       "/cases/chernikovka-stalinka/gallery-before/06.webp",
-      "/cases/chernikovka-stalinka/gallery-before/07.webp",
     ],
   },
   {
@@ -534,6 +616,7 @@ export const cases: RenovationCase[] = [
       "/cases/novoselov-8/gallery/01.webp",
       "/cases/novoselov-8/gallery/02.webp",
       "/cases/novoselov-8/gallery/magazine.webp",
+      "/cases/novoselov-8/oblojka.webp",
       "/cases/novoselov-8/gallery/04.webp",
       "/cases/novoselov-8/gallery/05.webp",
       "/cases/novoselov-8/gallery/06.webp",
@@ -609,6 +692,7 @@ export const cases: RenovationCase[] = [
     gallery: [
       "/cases/internatsionalnaya/gallery/01.webp",
       "/cases/internatsionalnaya/gallery/02.webp",
+      "/cases/internatsionalnaya/oblojka.webp",
       "/cases/internatsionalnaya/gallery/03.webp",
       "/cases/internatsionalnaya/gallery/04.webp",
       "/cases/internatsionalnaya/gallery/05.webp",
@@ -629,23 +713,6 @@ export const cases: RenovationCase[] = [
     ],
   },
   {
-    slug: "grani-sultanova-28",
-    title: "ЖК Грани",
-    objectType: "apartment",
-    complex: "Грани",
-    cover: "/placeholders/repair-in-progress/cover-02.webp",
-    card: "/placeholders/repair-in-progress/card-02.webp",
-    galleryBefore: [
-      "/cases/grani-sultanova-28/gallery-before/01.webp",
-      "/cases/grani-sultanova-28/gallery-before/02.webp",
-      "/cases/grani-sultanova-28/gallery-before/03.webp",
-      "/cases/grani-sultanova-28/gallery-before/04.webp",
-      "/cases/grani-sultanova-28/gallery-before/05.webp",
-      "/cases/grani-sultanova-28/gallery-before/06.webp",
-      "/cases/grani-sultanova-28/gallery-before/07.webp",
-    ],
-  },
-  {
     slug: "gran-familia",
     title: "ЖК Grand Family",
     objectType: "apartment",
@@ -660,6 +727,7 @@ export const cases: RenovationCase[] = [
       "/cases/gran-familia/gallery/02.png",
       "/cases/gran-familia/gallery/03.png",
       "/cases/gran-familia/gallery/04.png",
+      "/cases/gran-familia/oblojka.webp",
       "/cases/gran-familia/gallery/05.png",
       "/cases/gran-familia/gallery/06.png",
       "/cases/gran-familia/gallery/07.png",
