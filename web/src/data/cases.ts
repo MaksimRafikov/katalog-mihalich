@@ -729,16 +729,16 @@ export const cases: RenovationCase[] = [
     summary:
       "Новостройка, ремонт «стандарт». Около 50 м², ориентировочно 70 рабочих дней.",
     gallery: [
-      "/cases/gran-familia/gallery/01.png",
-      "/cases/gran-familia/gallery/02.png",
-      "/cases/gran-familia/gallery/03.png",
-      "/cases/gran-familia/gallery/04.png",
+      "/cases/gran-familia/gallery/01.webp",
+      "/cases/gran-familia/gallery/02.webp",
+      "/cases/gran-familia/gallery/03.webp",
+      "/cases/gran-familia/gallery/04.webp",
       "/cases/gran-familia/oblojka.webp",
-      "/cases/gran-familia/gallery/05.png",
-      "/cases/gran-familia/gallery/06.png",
-      "/cases/gran-familia/gallery/07.png",
-      "/cases/gran-familia/gallery/08.png",
-      "/cases/gran-familia/gallery/09.png",
+      "/cases/gran-familia/gallery/05.webp",
+      "/cases/gran-familia/gallery/06.webp",
+      "/cases/gran-familia/gallery/07.webp",
+      "/cases/gran-familia/gallery/08.webp",
+      "/cases/gran-familia/gallery/09.webp",
     ],
     videos: [
       {
