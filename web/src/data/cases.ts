@@ -426,7 +426,6 @@ export const cases: RenovationCase[] = [
       "/cases/greenwich/gallery/01.webp",
       "/cases/greenwich/gallery/02.webp",
       "/cases/greenwich/gallery/03.webp",
-      "/cases/greenwich/gallery/04.webp",
       "/cases/greenwich/oblojka.webp",
       "/cases/greenwich/gallery/05.webp",
       "/cases/greenwich/gallery/06.webp",
