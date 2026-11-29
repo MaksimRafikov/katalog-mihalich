@@ -64,6 +64,33 @@ export const AREA_FILTERS = [
 /** Newest first. Add published cases at the top. */
 export const cases: RenovationCase[] = [
   {
+    slug: "promeditsina",
+    title: "Офис ПроМедицина",
+    objectType: "commercial",
+    complex: "ПроМедицина",
+    cover: "/cases/promeditsina/cover.webp",
+    card: "/cases/promeditsina/oblojka.webp",
+    gallery: [
+      "/cases/promeditsina/gallery/01.webp",
+      "/cases/promeditsina/gallery/02.webp",
+      "/cases/promeditsina/gallery/03.webp",
+      "/cases/promeditsina/oblojka.webp",
+      "/cases/promeditsina/gallery/04.webp",
+      "/cases/promeditsina/gallery/05.webp",
+      "/cases/promeditsina/gallery/06.webp",
+      "/cases/promeditsina/gallery/07.webp",
+      "/cases/promeditsina/gallery/08.webp",
+      "/cases/promeditsina/gallery/09.webp",
+    ],
+    videos: [
+      {
+        src: "/cases/promeditsina/after.mp4",
+        poster: "/cases/promeditsina/review-poster.webp",
+        label: "После ремонта",
+      },
+    ],
+  },
+  {
     slug: "grani-sultanova-28",
     title: "ЖК Грани",
     objectType: "apartment",
