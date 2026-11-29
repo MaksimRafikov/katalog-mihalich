@@ -343,7 +343,7 @@ export const cases: RenovationCase[] = [
     objectType: "apartment",
     area: 35,
     complex: "Цветы Башкирии",
-    cover: "/placeholders/repair-in-progress/cover-06.webp",
+    cover: "/cases/murzina/cover.webp",
     card: "/cases/murzina/oblojka.webp",
     plan: "/cases/murzina/plan-new.webp",
     gallery: [
