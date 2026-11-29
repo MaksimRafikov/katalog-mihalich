@@ -402,6 +402,13 @@ export const cases: RenovationCase[] = [
       "/cases/spatara/gallery/10.webp",
       "/cases/spatara/gallery/11.webp",
     ],
+    videos: [
+      {
+        src: "/cases/spatara/after.mp4",
+        poster: "/cases/spatara/review-poster.webp",
+        label: "После ремонта",
+      },
+    ],
   },
   {
     slug: "entuziastov-7",
