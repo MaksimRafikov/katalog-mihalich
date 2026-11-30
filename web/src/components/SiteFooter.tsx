@@ -43,6 +43,19 @@ export function SiteFooter() {
           </a>
         </div>
       </div>
+      <div className="mx-auto max-w-[var(--max)] px-[var(--page-pad)] pb-8">
+        <p className="text-xs text-mute">
+          Разработка сайта —{" "}
+          <a
+            href="https://maximrafikov.ru/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-2 hover:text-ink"
+          >
+            Максим Рафиков
+          </a>
+        </p>
+      </div>
     </footer>
   );
 }
