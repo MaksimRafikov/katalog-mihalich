@@ -64,6 +64,33 @@ export const AREA_FILTERS = [
 /** Catalog order: fullest covers & strongest interiors first, then thinner cases. */
 export const cases: RenovationCase[] = [
   {
+    slug: "limonariy",
+    title: "ЖК Лимонарий",
+    objectType: "apartment",
+    area: 115,
+    complex: "Лимонарий",
+    cover: "/cases/limonariy/cover.webp",
+    card: "/cases/limonariy/oblojka.webp",
+    gallery: [
+      "/cases/limonariy/gallery/01.webp",
+      "/cases/limonariy/gallery/02.webp",
+      "/cases/limonariy/gallery/03.webp",
+      "/cases/limonariy/gallery/04.webp",
+      "/cases/limonariy/oblojka.webp",
+      "/cases/limonariy/gallery/05.webp",
+      "/cases/limonariy/gallery/06.webp",
+      "/cases/limonariy/gallery/07.webp",
+      "/cases/limonariy/gallery/08.webp",
+    ],
+    videos: [
+      {
+        src: "/cases/limonariy/after.mp4",
+        poster: "/cases/limonariy/cover.webp",
+        label: "После ремонта",
+      },
+    ],
+  },
+  {
     slug: "imperial",
     title: "ЖК Империал",
     objectType: "apartment",

@@ -6,6 +6,7 @@ Next.js static catalog (Ellis-shaped) + content discipline from За Комфо�
 
 - **Фаза сейчас:** кейсы в каталоге; сверху полные с cover/gallery
 - **Сделано:**
+  - Полный: `limonariy` (ЖК Лимонарий — 115 м², cover + oblojka + gallery 01–08 + after.mp4)
   - Полный: `imperial` (ЖК Империал — cover + oblojka + gallery 01–16 + after.mp4)
   - Полные: `nesterovsky`, `kommunisticheskaya-98`, `entuziastov-12`, `novoselov-8`, `gran-familia`, `internatsionalnaya`, `chernikovka-stalinka` (title **ул. Ульяновых**)
   - Video-only: `petropavlovsky`, `cottage`, `cottage-160`, `senator-2`, …

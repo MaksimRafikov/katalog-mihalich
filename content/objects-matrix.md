@@ -11,6 +11,7 @@
 |-------------------------|-------|-----|-----|------|--------|---------|
 | promeditsina | Офис ПроМедицина | gallery 01–09 + cover + oblojka | after.mp4 | — | published | commercial; title «Офис ПроМедицина»; cover с медведем ~2.8∶1; card без медведя 4∶3; сырьё `Проекты/Офис ПроМедицина` |
 | barsuanbashevo | Коттедж Барсуанбашево | gallery 01–17 + cover + oblojka | — | — | published | title «Коттедж с. Барсуанбашево»; без area; cover с медведем ~2.8∶1; card без медведя 4∶3; сырьё `Проекты/Коттедж Барсуанбашево` |
+| limonariy | ЖК Лимонарий, 115 кв м | gallery 01–08 + cover + oblojka | after.mp4 | — | published | title «ЖК Лимонарий»; area 115; cover с медведем ~2.8∶1; card без медведя 4∶3; сырьё `Проекты/ЖК Лимонарий, 115 кв м` |
 | imperial | ЖК Империал | gallery 01–16 + cover + oblojka | after.mp4 | — | published | cover с медведем ~2.8∶1; card без медведя 4∶3; сырьё `Проекты/ЖК Империал` |
 | gran-familia | ЖК GranFamilia, 50 кв м | 10+ | 1 | Информация.docx | ready | В каталоге: cover + gallery/01–09 + after.mp4 |
 | banya | Баня | 24 | 2 | Описание.docx | partial | + ChatGPT-картинки — не в прод |
