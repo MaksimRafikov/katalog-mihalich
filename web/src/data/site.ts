@@ -21,6 +21,8 @@ export const site = {
   phoneHref: "+79373181252",
   email: "bulyukindm@gmail.com",
   mainSite: "https://remont-mihalich.ru/",
+  /** Каталог на поддомене (прод). Пока черновик — сверить DNS/SSL перед выкладкой. */
+  catalogSite: "https://katalog.remont-mihalich.ru/",
   whatsapp: "https://wa.me/79373181252",
   telegram: "https://t.me/denis_mihailovih",
   /** Составной логотип в шапке/hero: mascot + wordmark + HTML-подпись */

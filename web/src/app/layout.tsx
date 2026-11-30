@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   description:
     "Каталог реализованных ремонтов квартир, домов и коммерции в Уфе. Компания «Михалыч».",
-  metadataBase: new URL(site.mainSite),
+  metadataBase: new URL(site.catalogSite),
 };
 
 export default function RootLayout({

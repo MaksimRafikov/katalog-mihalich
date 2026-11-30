@@ -8,6 +8,7 @@ import {
 } from "@/components/CatalogFilters";
 import {
   AREA_FILTERS,
+  catalogAreaFilters,
   catalogComplexes,
   catalogPreviewSrc,
   objectTypeLabel,
@@ -21,6 +22,7 @@ export function CatalogView() {
   const [complex, setComplex] = useState("all");
 
   const complexes = useMemo(() => catalogComplexes(), []);
+  const areaFilters = useMemo(() => catalogAreaFilters(), []);
 
   const filtered = useMemo(() => {
     const areaRule =
@@ -35,7 +37,10 @@ export function CatalogView() {
       }
       if (area === "all") return true;
       if (item.area == null) return false;
-      return item.area >= areaRule.min && item.area < areaRule.max;
+      return (
+        item.area >= areaRule.min &&
+        (areaRule.max === Infinity || item.area <= areaRule.max)
+      );
     });
   }, [objectType, area, complex]);
 
@@ -52,6 +57,7 @@ export function CatalogView() {
         area={area}
         complex={complex}
         complexes={complexes}
+        areaFilters={areaFilters}
         onObjectTypeChange={setObjectType}
         onAreaChange={setArea}
         onComplexChange={setComplex}
@@ -61,7 +67,6 @@ export function CatalogView() {
         publishedCases().length === 0 ? (
           <p className="max-w-xl text-sm text-mute">
             Объекты появятся здесь по мере подготовки фото и коротких видео.
-            Сырые материалы лежат в архиве проекта и не публикуются напрямую.
           </p>
         ) : (
           <CatalogEmptyFilters onReset={reset} />

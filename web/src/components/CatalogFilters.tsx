@@ -2,11 +2,15 @@
 
 import { AREA_FILTERS, OBJECT_FILTERS } from "@/data/cases";
 
+type AreaFilterOption = (typeof AREA_FILTERS)[number];
+
 type CatalogFiltersProps = {
   objectType?: string;
   area?: string;
   complex?: string;
   complexes?: string[];
+  /** Only buckets with published cases; defaults to all AREA_FILTERS */
+  areaFilters?: readonly AreaFilterOption[];
   onObjectTypeChange?: (value: string) => void;
   onAreaChange?: (value: string) => void;
   onComplexChange?: (value: string) => void;
@@ -43,6 +47,7 @@ export function CatalogFilters({
   area = "all",
   complex = "all",
   complexes = [],
+  areaFilters = AREA_FILTERS,
   onObjectTypeChange,
   onAreaChange,
   onComplexChange,
@@ -87,7 +92,7 @@ export function CatalogFilters({
       ) : null}
 
       <div className={filterRow} role="group" aria-label="Площадь">
-        {AREA_FILTERS.map((item) => {
+        {areaFilters.map((item) => {
           const active = area === item.id;
           return (
             <button
