@@ -64,6 +64,33 @@ export const AREA_FILTERS = [
 /** Catalog order: fullest covers & strongest interiors first, then thinner cases. */
 export const cases: RenovationCase[] = [
   {
+    slug: "nesterovsky",
+    title: "ЖК Нестеровский",
+    objectType: "apartment",
+    complex: "Нестеровский",
+    cover: "/cases/nesterovsky/cover.webp",
+    card: "/cases/nesterovsky/oblojka.webp",
+    gallery: [
+      "/cases/nesterovsky/gallery/01.webp",
+      "/cases/nesterovsky/gallery/02.webp",
+      "/cases/nesterovsky/gallery/03.webp",
+      "/cases/nesterovsky/oblojka.webp",
+      "/cases/nesterovsky/gallery/04.webp",
+      "/cases/nesterovsky/gallery/05.webp",
+      "/cases/nesterovsky/gallery/06.webp",
+      "/cases/nesterovsky/gallery/07.webp",
+      "/cases/nesterovsky/gallery/08.webp",
+      "/cases/nesterovsky/gallery/09.webp",
+    ],
+    videos: [
+      {
+        src: "/cases/nesterovsky/after.mp4",
+        poster: "/cases/nesterovsky/cover.webp",
+        label: "После ремонта",
+      },
+    ],
+  },
+  {
     slug: "cottage-cvety-bashkirii",
     title: "Коттедж Цветы Башкирии",
     objectType: "house",
