@@ -64,6 +64,40 @@ export const AREA_FILTERS = [
 /** Catalog order: fullest covers & strongest interiors first, then thinner cases. */
 export const cases: RenovationCase[] = [
   {
+    slug: "imperial",
+    title: "ЖК Империал",
+    objectType: "apartment",
+    complex: "Империал",
+    cover: "/cases/imperial/cover.webp",
+    card: "/cases/imperial/oblojka.webp",
+    gallery: [
+      "/cases/imperial/gallery/01.webp",
+      "/cases/imperial/gallery/02.webp",
+      "/cases/imperial/gallery/03.webp",
+      "/cases/imperial/oblojka.webp",
+      "/cases/imperial/gallery/04.webp",
+      "/cases/imperial/gallery/05.webp",
+      "/cases/imperial/gallery/06.webp",
+      "/cases/imperial/gallery/07.webp",
+      "/cases/imperial/gallery/08.webp",
+      "/cases/imperial/gallery/09.webp",
+      "/cases/imperial/gallery/10.webp",
+      "/cases/imperial/gallery/11.webp",
+      "/cases/imperial/gallery/12.webp",
+      "/cases/imperial/gallery/13.webp",
+      "/cases/imperial/gallery/14.webp",
+      "/cases/imperial/gallery/15.webp",
+      "/cases/imperial/gallery/16.webp",
+    ],
+    videos: [
+      {
+        src: "/cases/imperial/after.mp4",
+        poster: "/cases/imperial/cover.webp",
+        label: "После ремонта",
+      },
+    ],
+  },
+  {
     slug: "nesterovsky",
     title: "ЖК Нестеровский",
     objectType: "apartment",
@@ -566,21 +600,6 @@ export const cases: RenovationCase[] = [
       "/cases/marmyleva/gallery-before/03.webp",
       "/cases/marmyleva/gallery-before/04.webp",
       "/cases/marmyleva/gallery-before/05.webp",
-    ],
-  },
-  {
-    slug: "imperial",
-    title: "ЖК Империал",
-    objectType: "apartment",
-    complex: "Империал",
-    cover: "/placeholders/repair-in-progress/cover-01.webp",
-    card: "/placeholders/repair-in-progress/card-01.webp",
-    videos: [
-      {
-        src: "/cases/imperial/after.mp4",
-        poster: "/cases/imperial/review-poster.webp",
-        label: "После ремонта",
-      },
     ],
   },
   {

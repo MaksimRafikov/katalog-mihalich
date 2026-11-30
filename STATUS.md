@@ -4,10 +4,11 @@ Next.js static catalog (Ellis-shaped) + content discipline from За Комфо�
 
 ## Handoff
 
-- **Фаза сейчас:** кейсы в каталоге; сверху новые video-only (`imperial`, `petropavlovsky`, …)
+- **Фаза сейчас:** кейсы в каталоге; сверху полные с cover/gallery
 - **Сделано:**
-  - Video-only: `imperial` (ЖК Империал, after.mp4 + poster, cover `#070B14`)
-  - Полные: `kommunisticheskaya-98`, `entuziastov-12`, `novoselov-8`, `gran-familia`, `internatsionalnaya`, `chernikovka-stalinka` (title **ул. Ульяновых**)
+  - Полный: `imperial` (ЖК Империал — cover + oblojka + gallery 01–16 + after.mp4)
+  - Полные: `nesterovsky`, `kommunisticheskaya-98`, `entuziastov-12`, `novoselov-8`, `gran-familia`, `internatsionalnaya`, `chernikovka-stalinka` (title **ул. Ульяновых**)
+  - Video-only: `petropavlovsky`, `cottage`, `cottage-160`, `senator-2`, …
   - Черновики «только до» (`galleryBefore`), cover `#070B14`: `bystro-lunch`, `yarkiy`, `pushkina`, `parhomenko-123`, `grani-sultanova-28`, `marmyleva`, `nagaevsky-park`, `cottage-2024-12`
   - Каталог: превью = `oblojka.webp` из **Обложка** (без медведя); страница кейса: hero = `cover.webp` из **Главное** (медведь ок)
   - Порядок медиа: `gallery` → `videos` → `galleryBefore`
