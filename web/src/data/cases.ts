@@ -64,6 +64,39 @@ export const AREA_FILTERS = [
 /** Catalog order: fullest covers & strongest interiors first, then thinner cases. */
 export const cases: RenovationCase[] = [
   {
+    slug: "cottage-cvety-bashkirii",
+    title: "Коттедж Цветы Башкирии",
+    objectType: "house",
+    complex: "Цветы Башкирии",
+    cover: "/cases/cottage-cvety-bashkirii/cover.webp",
+    card: "/cases/cottage-cvety-bashkirii/oblojka.webp",
+    gallery: [
+      "/cases/cottage-cvety-bashkirii/gallery/01.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/02.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/03.webp",
+      "/cases/cottage-cvety-bashkirii/oblojka.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/04.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/05.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/06.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/07.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/08.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/09.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/10.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/11.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/12.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/13.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/14.webp",
+      "/cases/cottage-cvety-bashkirii/gallery/15.webp",
+    ],
+    videos: [
+      {
+        src: "/cases/cottage-cvety-bashkirii/after.mp4",
+        poster: "/cases/cottage-cvety-bashkirii/cover.webp",
+        label: "После ремонта",
+      },
+    ],
+  },
+  {
     slug: "barsuanbashevo",
     title: "Коттедж с. Барсуанбашево",
     objectType: "house",
@@ -455,6 +488,13 @@ export const cases: RenovationCase[] = [
       "/cases/novoselov-8/gallery/09.webp",
       "/cases/novoselov-8/gallery/10.webp",
       "/cases/novoselov-8/gallery/11.webp",
+    ],
+    videos: [
+      {
+        src: "/cases/novoselov-8/after.mp4",
+        poster: "/cases/novoselov-8/cover.webp",
+        label: "После ремонта",
+      },
     ],
   },
   {
