@@ -12,9 +12,6 @@ export default function ContactsPage() {
       <h1 className="mt-2 font-display text-3xl text-ink md:text-4xl">
         Контакты
       </h1>
-      <p className="mt-3 max-w-xl text-sm text-mute md:text-base">
-        Заявка и расчёт — на основном сайте. Здесь — прямые каналы.
-      </p>
 
       <dl className="mt-10 grid max-w-lg gap-6 text-sm">
         <div>
